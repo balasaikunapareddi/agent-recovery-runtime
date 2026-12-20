@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-recovery-runtime"
+version = "0.1.0"
+description = "Durable execution runtime for AI agents that survives workers being killed mid-job, using persistent job ownership, leases with heartbeats, per-step checkpoints, abandoned-job recovery, retry limits, fencing tokens, and idempotent side effects, with a kill-the-worker UI and a process-kill benchmark against in-memory and whole-job-retry baselines."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+agent-recovery-runtime = "agent_recovery_runtime.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
